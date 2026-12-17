@@ -1,0 +1,17 @@
+# Numerical environment used for the dissertation reference audit; Python 3.12.
+cobra==0.30.0
+optlang==1.9.1
+swiglpk==5.0.13
+python-libsbml==5.22.0
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.17.0
+sympy==1.14.0
+networkx==3.4.2
+pydantic==2.14.4
+# Walkthrough and notebook smoke testing (no notebook-side installs).
+matplotlib>=3.9,<4
+jupyterlab>=4,<5
+nbformat>=5,<6
+nbclient>=0.10,<1
+ipykernel>=6,<8

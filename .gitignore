@@ -1,0 +1,21 @@
+# Local model, data and results (not redistributed)
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+
+# Pinned upstream inputs if downloaded outside data/
+yeast902GEM.xml
+Yeastract-Regulations-Saccharomyces_cerevisiae_S288c-2026-10-28.tsv.gz
+# Local credentials and archives
+.env
+.env.*
+*.zip

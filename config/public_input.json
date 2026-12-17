@@ -1,0 +1,29 @@
+{
+  "snapshot": "Yeastract-Regulations-Saccharomyces_cerevisiae_S288c-2026-10-28.tsv.gz",
+  "sha256": "6d098c8ed1d552e5e541e4e57182d08f0998256d7110d83eeaed4cfc5bb6650f",
+  "orientation_policy": "exclude_review",
+  "review_rules_file": "config/orientation_review_rules.json",
+  "reference_model": "Yeast9 v9.0.2",
+  "grouping_modes": [
+    "grouped",
+    "ungrouped"
+  ],
+  "expected_metabolic_BE_rows_before_selection": 12117,
+  "orientation_globally_verified": false,
+  "sign_transformation": false,
+  "model_name": "yeast902GEM.xml",
+  "model_sha256": "9fd2c572cace73c2ea835205617313554d1bf89f4ef077f49defbdfa219a4ad7",
+  "target_id": "r_1761",
+  "biomass_id": "r_2111",
+  "timeout": 20,
+  "medium_file": "config/reference_medium.json",
+  "model_version": "9.0.2",
+  "solver": "glpk",
+  "yeastract_source": "https://yeastract.com/download.php",
+  "model_source": "https://github.com/SysBioChalmers/yeast-GEM/releases",
+  "model_download": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/v9.0.2/model/yeast-GEM.xml",
+  "solver_tolerances_observed": {
+    "feasibility": 1e-07,
+    "integrality": 1e-07
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "source_snapshot": "Yeastract-Regulations-Saccharomyces_cerevisiae_S288c-2026-10-28.tsv.gz",
+  "source_sha256": "6d098c8ed1d552e5e541e4e57182d08f0998256d7110d83eeaed4cfc5bb6650f",
+  "scope": "Public-only metadata and primary-source review. No automatic inversion, no claim of validated global orientation. Specific supported directions are not magnitude validation. Rules flag entire named TF/study/assay cohort for review whenever specific evidence warrants checking it.",
+  "rules": [
+    {
+      "pubmedid": "39915438",
+      "experiment": "RNA-seq analysis - WT vs TF Deletion",
+      "status": "review_required",
+      "reason": "Primary study reports SUR2 upregulated in rox1Δ; two exported SUR2 values are negative. Quarantine cohort for contrast review, not a claim about every row.",
+      "source": "https://doi.org/10.1038/s41467-025-56561-y",
+      "match": {
+        "TFgene": "ROX1"
+      }
+    },
+    {
+      "pubmedid": "25957495",
+      "experiment": "Microarray analysis - WT vs TF Deletion",
+      "status": "review_required",
+      "reason": "Primary study reports SIP4 derepressed in ume6 mutants in YPD; corresponding exported YPD value is negative. Quarantine cohort for contrast review, not a claim about every row.",
+      "source": "https://doi.org/10.1007/s00438-015-1051-5",
+      "match": {
+        "TFgene": "UME6"
+      }
+    },
+    {
+      "pubmedid": "39565215",
+      "experiment": "Microarray hybridization - wt vs TF overexpression",
+      "status": "review_required",
+      "reason": "Primary study and GSE262043 compare a hyperactive SEF1-VP16 fusion with WT; not unequivocal abundance overexpression. All 516 finite values are positive while 183 have Negative association. Perturbation and signed-value interpretation require review.",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262043",
+      "match": {
+        "TFgene": "SEF1"
+      }
+    },
+    {
+      "pubmedid": "39994647",
+      "experiment": "RNA-seq analysis - TF Over-expression vs WT",
+      "status": "review_required",
+      "reason": "Public cohort lists strain cen.pk-2-1C, whereas the study compares CEN.PK2-1D and CEN.PK-Rap; paired timepoint examples under another label are sign-concordant but differ in magnitude. Metadata and overlap need review, not sign inversion.",
+      "source": "https://doi.org/10.1186/s12934-025-02667-3",
+      "match": {
+        "TFgene": "RAP1"
+      }
+    },
+    {
+      "pubmedid": "24237754",
+      "experiment": "Microarray analysis - WT vs TF Deletion",
+      "status": "direction_supported",
+      "reason": "Paper reports higher expression in WT under DTT relative to hac1Δ; exported negative sign is consistent with mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1111/1567-1364.12125",
+      "match": {
+        "TFgene": "HAC1",
+        "TGorf": "YBR201W",
+        "Strain": "cen.pk-113-5D",
+        "EnvironmentalCondition": "The strains were inoculated into SD-Ura medium and grown to OD600 nm = 0.4. 2 mM DTT was added into the medium to induce ER stress for 2 h.",
+        "Log2FC": "-1.664578"
+      }
+    },
+    {
+      "pubmedid": "24237754",
+      "experiment": "Microarray analysis - WT vs TF Deletion",
+      "status": "direction_supported",
+      "reason": "Paper reports higher expression in WT under DTT relative to hac1Δ; exported negative sign is consistent with mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1111/1567-1364.12125",
+      "match": {
+        "TFgene": "HAC1",
+        "TGorf": "YML130C",
+        "Strain": "cen.pk-113-5D",
+        "EnvironmentalCondition": "The strains were inoculated into SD-Ura medium and grown to OD600 nm = 0.4. 2 mM DTT was added into the medium to induce ER stress for 2 h.",
+        "Log2FC": "-2.35916"
+      }
+    },
+    {
+      "pubmedid": "24237754",
+      "experiment": "Microarray analysis - WT vs TF Deletion",
+      "status": "direction_supported",
+      "reason": "Paper reports higher expression in WT under DTT relative to hac1Δ; exported negative sign is consistent with mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1111/1567-1364.12125",
+      "match": {
+        "TFgene": "HAC1",
+        "TGorf": "YOL031C",
+        "Strain": "cen.pk-113-5D",
+        "EnvironmentalCondition": "The strains were inoculated into SD-Ura medium and grown to OD600 nm = 0.4. 2 mM DTT was added into the medium to induce ER stress for 2 h.",
+        "Log2FC": "-2.728022"
+      }
+    },
+    {
+      "pubmedid": "24237754",
+      "experiment": "Microarray analysis - WT vs TF Deletion",
+      "status": "direction_supported",
+      "reason": "Paper reports higher expression in WT under DTT relative to hac1Δ; exported negative sign is consistent with mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1111/1567-1364.12125",
+      "match": {
+        "TFgene": "HAC1",
+        "TGorf": "YJL034W",
+        "Strain": "cen.pk-113-5D",
+        "EnvironmentalCondition": "The strains were inoculated into SD-Ura medium and grown to OD600 nm = 0.4. 2 mM DTT was added into the medium to induce ER stress for 2 h.",
+        "Log2FC": "-1.602758"
+      }
+    },
+    {
+      "pubmedid": "39994647",
+      "experiment": "RNA-seq - wt vs TF overexpression",
+      "status": "direction_supported",
+      "reason": "Paper explicitly reports up/down direction at this sampled growth phase in Rap1-overexpressing strain vs CEN.PK2-1D; exported sign supports mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1186/s12934-025-02667-3",
+      "match": {
+        "TFgene": "RAP1",
+        "TGorf": "YDR050C",
+        "Strain": "CEN.PK2-1D",
+        "EnvironmentalCondition": "YPD medium (15h) (diauxic shift)",
+        "Log2FC": "1.62003697342488"
+      }
+    },
+    {
+      "pubmedid": "39994647",
+      "experiment": "RNA-seq - wt vs TF overexpression",
+      "status": "direction_supported",
+      "reason": "Paper explicitly reports up/down direction at this sampled growth phase in Rap1-overexpressing strain vs CEN.PK2-1D; exported sign supports mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1186/s12934-025-02667-3",
+      "match": {
+        "TFgene": "RAP1",
+        "TGorf": "YDR342C",
+        "Strain": "CEN.PK2-1D",
+        "EnvironmentalCondition": "YPD medium (15h) (diauxic shift)",
+        "Log2FC": "1.53039436837294"
+      }
+    },
+    {
+      "pubmedid": "39994647",
+      "experiment": "RNA-seq - wt vs TF overexpression",
+      "status": "direction_supported",
+      "reason": "Paper explicitly reports up/down direction at this sampled growth phase in Rap1-overexpressing strain vs CEN.PK2-1D; exported sign supports mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1186/s12934-025-02667-3",
+      "match": {
+        "TFgene": "RAP1",
+        "TGorf": "YDR342C",
+        "Strain": "CEN.PK2-1D",
+        "EnvironmentalCondition": "YPD medium (36h) (post-diauxic shift)",
+        "Log2FC": "-1.24809918162175"
+      }
+    },
+    {
+      "pubmedid": "39994647",
+      "experiment": "RNA-seq - wt vs TF overexpression",
+      "status": "direction_supported",
+      "reason": "Paper explicitly reports up/down direction at this sampled growth phase in Rap1-overexpressing strain vs CEN.PK2-1D; exported sign supports mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1186/s12934-025-02667-3",
+      "match": {
+        "TFgene": "RAP1",
+        "TGorf": "YDR343C",
+        "Strain": "CEN.PK2-1D",
+        "EnvironmentalCondition": "YPD medium (15h) (diauxic shift)",
+        "Log2FC": "1.57939210038443"
+      }
+    },
+    {
+      "pubmedid": "39994647",
+      "experiment": "RNA-seq - wt vs TF overexpression",
+      "status": "direction_supported",
+      "reason": "Paper explicitly reports up/down direction at this sampled growth phase in Rap1-overexpressing strain vs CEN.PK2-1D; exported sign supports mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1186/s12934-025-02667-3",
+      "match": {
+        "TFgene": "RAP1",
+        "TGorf": "YDR343C",
+        "Strain": "CEN.PK2-1D",
+        "EnvironmentalCondition": "YPD medium (36h) (post-diauxic shift)",
+        "Log2FC": "-1.31401722008123"
+      }
+    },
+    {
+      "pubmedid": "39994647",
+      "experiment": "RNA-seq - wt vs TF overexpression",
+      "status": "direction_supported",
+      "reason": "Paper explicitly reports up/down direction at this sampled growth phase in Rap1-overexpressing strain vs CEN.PK2-1D; exported sign supports mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1186/s12934-025-02667-3",
+      "match": {
+        "TFgene": "RAP1",
+        "TGorf": "YPR074C",
+        "Strain": "CEN.PK2-1D",
+        "EnvironmentalCondition": "YPD medium (15h) (diauxic shift)",
+        "Log2FC": "-1.66766281293784"
+      }
+    },
+    {
+      "pubmedid": "39994647",
+      "experiment": "RNA-seq - wt vs TF overexpression",
+      "status": "direction_supported",
+      "reason": "Paper explicitly reports up/down direction at this sampled growth phase in Rap1-overexpressing strain vs CEN.PK2-1D; exported sign supports mutant/WT direction for this example. Magnitude not independently verified.",
+      "source": "https://doi.org/10.1186/s12934-025-02667-3",
+      "match": {
+        "TFgene": "RAP1",
+        "TGorf": "YAL038W",
+        "Strain": "CEN.PK2-1D",
+        "EnvironmentalCondition": "YPD medium (15h) (diauxic shift)",
+        "Log2FC": "1.85826109744805"
+      }
+    }
+  ]
+}
