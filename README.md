@@ -1,8 +1,8 @@
 # Transcription factor metabolic modelling in _Saccharomyces cerevisiae_
 
-This notebook-based workflow integrates quantitative transcriptional regulation data from YEASTRACT+ with the Yeast9 genome-scale metabolic model to investigate how transcription factor (TF) deletion and overexpression affect ethanol-related metabolic fluxes.
+This Python workflow integrates quantitative transcriptional regulation data from YEASTRACT+ with the Yeast9 genome-scale metabolic model to investigate the effects of transcription factor deletion and overexpression on metabolic fluxes.
 
-It adapts the modelling pipeline developed for an MSc dissertation to the public YEASTRACT+ export. The code has been adapted for reproducibility with the published dataset.
+Originally developed as part of my MSc dissertation, the pipeline uses bioethanol production in _Saccharomyces cerevisiae_ as a case study to demonstrate how computational modelling can help prioritise genetic interventions for experimental validation. This repository adapts the original workflow to the publicly available YEASTRACT+ dataset.
 
 ## Getting started
 
@@ -16,7 +16,7 @@ source .venv/bin/activate     # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
 ```
 
-**Note:** this project is made to run on Python 3.12 with the requirements stated in `requirements.txt` - note that using enviroments such as Colab Notebooks might require further adjustments in order to the project run properly.
+**Note:** this project is made to run on Python 3.12 with the requirements stated in `requirements.txt` - note that using environments such as Colab Notebooks might require further adjustments in order to the project run properly.
 
 Download the following files from their original sources and place them in `data/`.
 
